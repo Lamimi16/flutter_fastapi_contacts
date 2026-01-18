@@ -1,0 +1,21 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+pubspec.lock
+
+# VSCode
+.vscode/
+
+# Backend
+venv/
+__pycache__/
+*.pyc
+
+# JetBrains
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
